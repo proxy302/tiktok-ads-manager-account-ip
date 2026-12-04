@@ -63,8 +63,6 @@ The rule is simple: one IP per person who needs one, and zero per ad account, Ti
 
 Proxy302's static ISP IPs are priced per IP and the same in every country: 1 day $0.50, 30 days $7.99, 60 days $15.98, 90 days $23.97. Each IP is HTTP or SOCKS5, chosen when you buy.
 
-Black Friday, 24 Nov to 4 Dec 2026 (UTC+8): static ISP 60 days $14.00 and 90 days $18.00; 1 to 30 days unchanged. <!-- bf2026 -->
-
 See [proxy302.com/locations](https://proxy302.com/locations/) for the countries and [proxy302.com/pricing](https://proxy302.com/pricing/) for all prices. Choose the country the person works in. The markets your campaigns target are set in the campaign, not by your IP.
 
 ## 5. Setup
